@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Data and Outputs (Requested)
+images/
+output/
+outputs/
+
+# Specific Data Files found in the project
+*.dxf
+*.json
+*.jpg
+*.png
+canvas_data.json
+yerlesim.dxf
+holes_detected_output.jpg
+scaling_gorsel_kanit.png
+
+# IDE / OS specific files
+.vscode/
+.idea/
+.DS_Store
